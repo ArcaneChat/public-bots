@@ -203,12 +203,24 @@
       "lang": "en",
       "admin": "testrun",
       "url": "https://i.delta.chat/#B854D991B27307F8393A934CEE9BFD63D19250D3&a=web2img%40testrun.org&n=Web%20to%20Image&i=le_x0ejIaW-&s=EESq-4vLPM3"
+    },
+    {
+      "description": "Michiflin AI: asistente privado en Delta Chat (web, descargas, IA, biblioteca y Live).",
+      "lang": "es",
+      "admin": "YosvanyAlain",
+      "url": "https://i.delta.chat/#45824F71C9950BC6C2B1E8ABA2B91F8FF7624438&v=3&i=oWYyK_7Vy2i30uvx0Etzfvo2&s=uD3ZUu4mwm93mBo40jrbllkA&a=fe97bmzgp%40nine.testrun.org&n=Michiflin+AI"
     }
   ],
   "admins": {
-    "adbenitez": { "url": "mailto:adb@arcanechat.me" },
-    "Nelson": { "url": "mailto:nelsonr9608@nauta.cu" },
-    "missytake": { "url": "mailto:missytake@systemli.org" },
+    "adbenitez": {
+      "url": "mailto:adb@arcanechat.me"
+    },
+    "Nelson": {
+      "url": "mailto:nelsonr9608@nauta.cu"
+    },
+    "missytake": {
+      "url": "mailto:missytake@systemli.org"
+    },
     "testrun": {
       "url": "https://i.delta.chat/#2CBB755B2E8728CF00C31C1C25EE97CDD05E7A0F&a=sysadmin%40testrun.org&n=testrun.org%20admins&i=3iKGEoMO1V5&s=IDJTCaSCBAd"
     },
